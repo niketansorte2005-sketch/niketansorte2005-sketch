@@ -19,9 +19,9 @@ Interested in embedded systems, IoT, VLSI and practical software development. My
 
 | Project | Engineering focus | Verification |
 | --- | --- | --- |
-| [EdgePulse Adaptive Monitor](https://github.com/niketansorte2005-sketch/edgepulse-adaptive-monitor) | ESP32 vibration monitoring, adaptive C++ signal processing and Python telemetry | 10 passing host test groups; simulated hardware workflow |
-| [SchemaGuard Data Quality Workbench](https://github.com/niketansorte2005-sketch/schemaguard-data-quality-workbench) | Python data validation, drift monitoring, SQLite history and HTML reports | 19 passing tests, including an end-to-end demo |
-| [TaskRelay Durable Job Queue](https://github.com/niketansorte2005-sketch/taskrelay-durable-job-queue) | SQLite-backed job processing, concurrent workers, idempotency and recovery | 16 passing tests, including concurrency and recovery |
+| [EdgePulse Adaptive Monitor](https://github.com/niketansorte2005-sketch/edgepulse-adaptive-monitor) | ESP32 vibration monitoring, adaptive C++ signal processing and Python telemetry | [10 passing host test groups](https://github.com/niketansorte2005-sketch/edgepulse-adaptive-monitor/actions); simulated hardware workflow |
+| [SchemaGuard Data Quality Workbench](https://github.com/niketansorte2005-sketch/schemaguard-data-quality-workbench) | Python data validation, drift monitoring, SQLite history and HTML reports | [19 passing tests](https://github.com/niketansorte2005-sketch/schemaguard-data-quality-workbench/actions), including an end-to-end demo |
+| [TaskRelay Durable Job Queue](https://github.com/niketansorte2005-sketch/taskrelay-durable-job-queue) | SQLite-backed job processing, concurrent workers, idempotency and recovery | [16 passing tests](https://github.com/niketansorte2005-sketch/taskrelay-durable-job-queue/actions), including concurrency and recovery |
 
 ## About this portfolio
 
