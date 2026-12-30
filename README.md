@@ -11,6 +11,10 @@ Interested in embedded systems, IoT, VLSI and practical software development. My
 - **Software:** Python, C/C++, data processing, automation and software testing
 - **Emerging technology:** edge computing, industrial IoT and applied AI
 
+## Academic mini-project
+
+[**Portable Voice Assistant using ESP32-S3**](https://github.com/niketansorte2005-sketch/esp32-s3-portable-voice-assistant) — third-year ECE team project (2025–26), with an assembled breadboard prototype, I2S audio architecture, OLED state feedback, report firmware and documented Wokwi validation. The repository includes original project photographs, simulation evidence and clearly identified verification limits.
+
 ## Selected repositories
 
 | Project | Engineering focus | Verification |
