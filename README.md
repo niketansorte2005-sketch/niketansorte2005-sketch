@@ -1,16 +1,26 @@
-## Hi there 👋
+# Niketan Sorte
 
-<!--
-**niketansorte2005-sketch/niketansorte2005-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electronics & Communication Engineering student (2027)**
 
-Here are some ideas to get you started:
+Interested in embedded systems, IoT, VLSI and practical software development. My focus is on understanding how electronics, firmware and software work together, with an emphasis on reproducible experiments and well-documented engineering projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical interests
+
+- **Embedded systems:** ESP32, Arduino, sensor interfacing and microcontroller fundamentals
+- **Electronics:** digital circuits, VLSI fundamentals and communication systems
+- **Software:** Python, C/C++, data processing, automation and software testing
+- **Emerging technology:** edge computing, industrial IoT and applied AI
+
+## Selected repositories
+
+| Project | Engineering focus | Verification |
+| --- | --- | --- |
+| [EdgePulse Adaptive Monitor](https://github.com/niketansorte2005-sketch/edgepulse-adaptive-monitor) | ESP32 vibration monitoring, adaptive C++ signal processing and Python telemetry | 10 passing host test groups; simulated hardware workflow |
+| [SchemaGuard Data Quality Workbench](https://github.com/niketansorte2005-sketch/schemaguard-data-quality-workbench) | Python data validation, drift monitoring, SQLite history and HTML reports | 19 passing tests, including an end-to-end demo |
+| [TaskRelay Durable Job Queue](https://github.com/niketansorte2005-sketch/taskrelay-durable-job-queue) | SQLite-backed job processing, concurrent workers, idempotency and recovery | 16 passing tests, including concurrency and recovery |
+
+## About this portfolio
+
+The repositories explore practical engineering problems across electronics and software. Each includes setup instructions, architectural notes, test results and known limitations. Some implementations are AI-assisted; experimental and simulated results are distinguished from physical hardware testing.
+
+Currently exploring embedded systems, semiconductor design concepts and reliable software systems.
